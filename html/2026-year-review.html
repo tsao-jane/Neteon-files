@@ -129,6 +129,7 @@ h2{font-family:var(--serif);font-weight:400;font-size:46px;line-height:1.06;lett
 .ctrl button:hover{border-color:var(--teal);color:var(--teal-deep)}
 .ctrl button:disabled{opacity:.35;cursor:default}
 .ctrl button:focus-visible{outline:2px solid var(--teal-deep);outline-offset:2px}
+.ctrl .arw{width:32px;height:32px;padding:0;display:grid;place-items:center}
 .ctrl .count{min-width:52px;text-align:center;font-variant-numeric:tabular-nums}
 
 @media print{
@@ -334,9 +335,9 @@ h2{font-family:var(--serif);font-weight:400;font-size:46px;line-height:1.06;lett
 </div></div>
 
 <div class="ctrl">
-  <button id="prev" aria-label="Previous slide">Prev</button>
+  <button id="prev" class="arw" aria-label="Previous slide"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   <span class="count" id="count">1 / 8</span>
-  <button id="next" aria-label="Next slide">Next</button>
+  <button id="next" class="arw" aria-label="Next slide"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   <button id="full">Full screen</button>
 </div>
 
