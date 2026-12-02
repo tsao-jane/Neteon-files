@@ -97,13 +97,19 @@ h2{font-family:var(--serif);font-weight:400;font-size:46px;line-height:1.06;lett
 .stack .a{position:absolute;left:0;top:0;width:84%;aspect-ratio:16/10}
 .stack .b{position:absolute;right:0;top:46%;width:60%;aspect-ratio:16/10}
 .s-blog .stack .a img{object-position:center 78%}
-.ainext{display:flex;flex-direction:column;gap:18px}
-.ainext .top{height:190px;flex:none}
-.ainext .top img{object-position:center 80%}
+.ainext{display:flex;flex-direction:column;gap:14px}
+.ainext .top{height:172px;flex:none}
+.trk{width:100%;border-collapse:collapse;margin-top:16px;font-size:13px;line-height:1.4}
+.trk th{text-align:left;font-weight:700;color:var(--teal-deep);white-space:nowrap;padding:8px 14px 8px 0;vertical-align:top}
+.trk td{padding:8px 14px 8px 0;vertical-align:top;color:var(--ink)}
+.trk td:nth-child(2){white-space:nowrap;font-weight:700}
+.trk td:last-child{color:var(--muted);padding-right:0}
+.trk tr+tr th,.trk tr+tr td{border-top:1px solid var(--soft)}
+.ainext .top img{object-position:center 76%}
 .aibox{background:var(--surface);border-radius:14px;padding:22px 26px;flex:1;display:flex;flex-direction:column}
 .aibox .note{margin-top:auto;padding-top:14px;font-size:12.5px;line-height:1.5;color:var(--muted)}
 .aibox h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.1}
-.steps{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:14px 22px;margin-top:12px}
 .steps li{font-size:14px;line-height:1.45;color:var(--muted)}
 .steps b{display:block;font-size:15px;color:var(--ink);margin-bottom:3px}
 .aibox .sub{font-size:13px;font-weight:700;color:var(--teal-deep);margin-top:16px}
@@ -335,14 +341,16 @@ h2{font-family:var(--serif);font-weight:400;font-size:46px;line-height:1.06;lett
       <div class="aibox">
         <h3>Next: get cited by AI tools</h3>
         <ul class="steps">
-          <li><b>Fix the pages</b>Add FAQ markup to neteon.ai posts and pick one official URL (www) for CMS posts.</li>
-          <li><b>Test every month</b>Ask the same 10 questions from December and log whether Neteon is mentioned or linked.</li>
+          <li><b>What to write</b>More standards guides, protocol comparisons and checklists, the posts AI tools already send readers to. Grow energy storage and edge AI deployment.</li>
+          <li><b>How to write it</b>Open with the question and a short answer, use comparison tables, add FAQ markup, and build a glossary of key terms.</li>
+          <li><b>Fix the pages</b>Pick one official URL (www) for CMS posts so search and AI tools see one version.</li>
+          <li><b>Test every month</b>Ask the same questions from December and log whether Neteon is mentioned and which URL is cited.</li>
         </ul>
-        <p class="sub">5 AI tools</p>
-        <p class="chips"><span>ChatGPT</span><span>Perplexity</span><span>Gemini</span><span>Copilot</span><span>Google AI Overview</span></p>
-        <p class="sub">10 topics, picked from posts that already get search or AI readers</p>
-        <p class="chips t"><span>Network redundancy</span><span>Industrial Ethernet</span><span>IEC 62443</span><span>OT cybersecurity</span><span>Data center power (EPMS)</span><span>TSN</span><span>Moxa distributors</span><span>MIL-STD-810G</span><span>Edge AI platforms</span><span>OPC UA</span></p>
-        <p class="note">Each test logs which URL is cited: cms.neteon.net, www.neteon.net, neteon.ai or LinkedIn. Results go in the "Blog AI citation tracker" tab of the Knowledge Hub sheet.</p>
+        <table class="trk">
+          <tr><th>Blog</th><td>10 questions · 5 tools</td><td>Network redundancy, Industrial Ethernet, IEC 62443, OT security, EPMS, TSN, MIL-STD-810G, OPC UA and more</td></tr>
+          <tr><th>Knowledge Hub</th><td>20 questions · 4 tools</td><td>Energy storage, TSN, data center power, edge AI for robots, remote monitoring, OT security</td></tr>
+        </table>
+        <p class="note">Tools: ChatGPT, Perplexity, Gemini, Google AI Overview, plus Copilot for the blog. Both trackers are tabs in the Knowledge Hub sheet.</p>
       </div>
     </div>
   </div>
